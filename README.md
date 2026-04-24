@@ -1,4 +1,4 @@
-# 🎥 AI Camera Assistant
+# 🎥  PerfectPose – AI Photo Pose Assistant
 
 A real-time, AI-powered camera assistant that detects your pose, analyzes your outfit and background,
 and overlays visual guides to help you take the perfect photo — all from a webcam.
@@ -240,6 +240,5 @@ resp   = client.detect_labels(Image={"Bytes": image_bytes})
 
 ---
 
-## 📄 License
 
-MIT — free to use, modify, and distribute.
+
