@@ -1,0 +1,23 @@
+# AI Camera Assistant — Python Requirements
+# Install with: pip install -r requirements.txt
+
+# Core computer vision
+opencv-python>=4.9.0
+opencv-contrib-python>=4.9.0
+numpy>=1.26.0
+
+# Pose estimation
+mediapipe>=0.10.9
+
+# Image utilities
+Pillow>=10.0.0
+
+# HTTP (used for Anthropic API calls - stdlib urllib is used but requests is nicer)
+# requests>=2.31.0   # optional — uncomment if you prefer requests over urllib
+
+# For optional webcam access on some Linux systems
+# v4l2-python3       # Linux only — uncomment if needed
+
+# Development / testing
+# pytest>=7.0.0
+# black>=23.0.0
